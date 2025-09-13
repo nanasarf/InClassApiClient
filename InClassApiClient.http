@@ -1,0 +1,6 @@
+@InClassApiClient_HostAddress = http://localhost:5251
+
+GET {{InClassApiClient_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
